@@ -1,25 +1,25 @@
 {
-  "checkedAt": "2026-11-29T02:21:04.640Z",
+  "checkedAt": "2026-11-30T02:09:05.090Z",
   "retailers": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "total": 640,
     "completed": 640,
     "unattempted": 0,
-    "verified": 51,
+    "verified": 46,
     "providers": {
       "BigBasket": {
         "searched": 160,
         "verified": 46,
         "failed": 0,
-        "noQuote": 117,
+        "noQuote": 115,
         "blocked": 121
       },
       "Blinkit": {
         "searched": 160,
-        "verified": 5,
+        "verified": 0,
         "failed": 0,
-        "noQuote": 156,
-        "blocked": 13
+        "noQuote": 160,
+        "blocked": 118
       },
       "Instamart": {
         "searched": 160,

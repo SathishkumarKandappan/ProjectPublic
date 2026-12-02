@@ -42,7 +42,7 @@
     "dal: ValueError: No unambiguous source date found"
   ],
   "extraSources": {
-    "checkedAt": "2026-12-02T16:12:58.838Z",
+    "checkedAt": "2026-12-02T17:45:31.771Z",
     "government": [
       {
         "provider": "data.gov.in",

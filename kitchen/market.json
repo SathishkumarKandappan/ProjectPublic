@@ -1,9 +1,6 @@
 {
-  "checkedAt": "2026-12-02T16:12:56.413890+00:00",
-  "errors": [
-    "rice: ValueError: No unambiguous source date found",
-    "dal: ValueError: No unambiguous source date found"
-  ],
+  "checkedAt": "2026-12-02T17:45:29.209772+00:00",
+  "errors": [],
   "records": [
     {
       "name": "Chana dal",
@@ -7930,6 +7927,15 @@
       "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
     },
     {
+      "name": "Chana dal",
+      "unit": "kg",
+      "price": 80,
+      "date": "2026-12-02",
+      "source": "India Prices",
+      "basis": "Listed dal retail price",
+      "url": "https://www.indiaprices.co.in/dal/bengaluru-dal-price/"
+    },
+    {
       "name": "Coriander leaves",
       "unit": "kg",
       "price": 15.5,
@@ -8011,6 +8017,15 @@
       "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
     },
     {
+      "name": "Idli rice",
+      "unit": "kg",
+      "price": 40,
+      "date": "2026-12-02",
+      "source": "India Prices",
+      "basis": "Listed rice retail price",
+      "url": "https://www.indiaprices.co.in/rice/bengaluru-rice-price/"
+    },
+    {
       "name": "Okra",
       "unit": "kg",
       "price": 42.5,
@@ -8027,6 +8042,15 @@
       "source": "Vegetable Market Price",
       "basis": "Retail range midpoint",
       "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Ponni rice (boiled)",
+      "unit": "kg",
+      "price": 55,
+      "date": "2026-12-02",
+      "source": "India Prices",
+      "basis": "Listed rice retail price",
+      "url": "https://www.indiaprices.co.in/rice/bengaluru-rice-price/"
     },
     {
       "name": "Potato",
@@ -8056,6 +8080,15 @@
       "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
     },
     {
+      "name": "Red rice",
+      "unit": "kg",
+      "price": 80,
+      "date": "2026-12-02",
+      "source": "India Prices",
+      "basis": "Listed rice retail price",
+      "url": "https://www.indiaprices.co.in/rice/bengaluru-rice-price/"
+    },
+    {
       "name": "Ridge gourd",
       "unit": "kg",
       "price": 56.5,
@@ -8063,6 +8096,24 @@
       "source": "Vegetable Market Price",
       "basis": "Retail range midpoint",
       "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Sona Masuri rice (raw)",
+      "unit": "kg",
+      "price": 60,
+      "date": "2026-12-02",
+      "source": "India Prices",
+      "basis": "Listed rice retail price",
+      "url": "https://www.indiaprices.co.in/rice/bengaluru-rice-price/"
+    },
+    {
+      "name": "Sona Masuri rice (steamed)",
+      "unit": "kg",
+      "price": 50,
+      "date": "2026-12-02",
+      "source": "India Prices",
+      "basis": "Listed rice retail price",
+      "url": "https://www.indiaprices.co.in/rice/bengaluru-rice-price/"
     },
     {
       "name": "Spinach",
@@ -8081,6 +8132,15 @@
       "source": "Vegetable Market Price",
       "basis": "Retail range midpoint",
       "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Toor dal",
+      "unit": "kg",
+      "price": 110,
+      "date": "2026-12-02",
+      "source": "India Prices",
+      "basis": "Listed dal retail price",
+      "url": "https://www.indiaprices.co.in/dal/bengaluru-dal-price/"
     }
   ]
 }

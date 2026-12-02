@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-01T02:26:50.418Z",
+  "checkedAt": "2026-12-02T16:25:25.192Z",
   "retailers": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "total": 640,
     "completed": 640,
     "unattempted": 0,
@@ -11,7 +11,7 @@
         "searched": 160,
         "verified": 46,
         "failed": 0,
-        "noQuote": 115,
+        "noQuote": 114,
         "blocked": 121
       },
       "Blinkit": {
@@ -37,7 +37,10 @@
       }
     }
   },
-  "marketErrors": [],
+  "marketErrors": [
+    "rice: ValueError: No unambiguous source date found",
+    "dal: ValueError: No unambiguous source date found"
+  ],
   "extraSources": {
     "checkedAt": "2026-12-02T16:12:58.838Z",
     "government": [

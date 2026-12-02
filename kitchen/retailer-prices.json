@@ -23645,9 +23645,9 @@
       "retailer": "BigBasket",
       "name": "Poha",
       "unit": "kg",
-      "price": 91.26,
+      "price": 93,
       "pack": "1 kg",
-      "packQuantity": 91.26,
+      "packQuantity": 93,
       "product": "Tata Sampann Thick Poha, 1 kg",
       "url": "https://bbnow.bigbasket.com/pd/40220133/tata-sampann-white-thick-poha-high-in-fibre-1-kg-pouch/?nc=l3category&t_pos_item=1&t_pos_sec=1&t_s=Thick%2520Poha",
       "observed": "2026-12-02",
@@ -23801,9 +23801,9 @@
       "retailer": "BigBasket",
       "name": "Sunflower oil",
       "unit": "litre",
-      "price": 157.12,
+      "price": 156.8,
       "pack": "2 L",
-      "packQuantity": 314.24,
+      "packQuantity": 313.6,
       "product": "Sunpure  Refined Sunflower Oil, 2 L",
       "url": "https://bbnow.bigbasket.com/pd/40277668/sunpure-refined-sunflower-oil-rich-in-vitamin-a-d-e-2-l-pet-bottle/?nc=l2category&t_pos_item=24&t_pos_sec=1&t_s=Refined%2520Sunflower%2520Oil",
       "observed": "2026-12-02",
@@ -23870,7 +23870,7 @@
       "source": "BigBasket · search / product structured offer"
     }
   ],
-  "checkedAt": "2026-12-02T16:25:25.192Z",
+  "checkedAt": "2026-12-02T17:57:54.503Z",
   "collection": {
     "date": "2026-12-02",
     "total": 640,
@@ -23882,7 +23882,7 @@
         "searched": 160,
         "verified": 46,
         "failed": 0,
-        "noQuote": 114,
+        "noQuote": 117,
         "blocked": 121
       },
       "Blinkit": {

@@ -23868,29 +23868,89 @@
       "url": "https://bbsaathi.bigbasket.com/pd/40172973/fresho-elephant-foot-yam-direct-institutional-1-kg/?nc=pbpc&t_pos_item=14",
       "observed": "2026-12-02",
       "source": "BigBasket · search / product structured offer"
+    },
+    {
+      "retailer": "Blinkit",
+      "name": "Carrot",
+      "unit": "kg",
+      "price": 46,
+      "pack": "500 g",
+      "packQuantity": 23,
+      "product": "Red Carrot - 500 g (Gajar)",
+      "url": "https://blinkit.com/prn/red-carrot-gajar/prid/344277",
+      "observed": "2026-12-03",
+      "source": "Blinkit · search / product structured offer"
+    },
+    {
+      "retailer": "Blinkit",
+      "name": "French beans",
+      "unit": "kg",
+      "price": 80,
+      "pack": "250 g",
+      "packQuantity": 20,
+      "product": "French Beans - 250 g",
+      "url": "https://blinkit.com/prn/french-fresh-beans--250-g/prid/4916",
+      "observed": "2026-12-03",
+      "source": "Blinkit · search / product structured offer"
+    },
+    {
+      "retailer": "Blinkit",
+      "name": "Masoor dal",
+      "unit": "kg",
+      "price": 114,
+      "pack": "(1 kg",
+      "packQuantity": 114,
+      "product": "Whole Farm Premium Masoor Dal (1 kg)",
+      "url": "https://blinkit.com/prn/x/prid/531200",
+      "observed": "2026-12-03",
+      "source": "Blinkit · search / product structured offer"
+    },
+    {
+      "retailer": "Blinkit",
+      "name": "Masoor dal",
+      "unit": "kg",
+      "price": 114,
+      "pack": "(1 kg",
+      "packQuantity": 114,
+      "product": "Whole Farm Premium Masoor Dal (1 kg)",
+      "url": "https://blinkit.com/prn/whole-farm-premium-masoor-dal/prid/531200",
+      "observed": "2026-12-03",
+      "source": "Blinkit · search / product structured offer"
+    },
+    {
+      "retailer": "Blinkit",
+      "name": "Pointed gourd",
+      "unit": "kg",
+      "price": 120,
+      "pack": "(250 g",
+      "packQuantity": 30,
+      "product": "Pointed Gourd (250 g) (Parwal)",
+      "url": "https://blinkit.com/prn/pointed-gourd-250-g-parval/prid/425780",
+      "observed": "2026-12-03",
+      "source": "Blinkit · search / product structured offer"
     }
   ],
-  "checkedAt": "2026-12-02T17:57:54.503Z",
+  "checkedAt": "2026-12-03T18:28:13.725Z",
   "collection": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "total": 640,
     "completed": 640,
     "unattempted": 0,
-    "verified": 46,
+    "verified": 5,
     "providers": {
       "BigBasket": {
-        "searched": 160,
-        "verified": 46,
-        "failed": 0,
-        "noQuote": 117,
-        "blocked": 121
-      },
-      "Blinkit": {
         "searched": 160,
         "verified": 0,
         "failed": 0,
         "noQuote": 160,
-        "blocked": 118
+        "blocked": 121
+      },
+      "Blinkit": {
+        "searched": 160,
+        "verified": 5,
+        "failed": 0,
+        "noQuote": 155,
+        "blocked": 13
       },
       "Instamart": {
         "searched": 160,

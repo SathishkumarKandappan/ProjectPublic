@@ -23930,13 +23930,13 @@
       "source": "Blinkit · search / product structured offer"
     }
   ],
-  "checkedAt": "2026-12-03T18:28:13.725Z",
+  "checkedAt": "2026-12-04T09:57:48.159Z",
   "collection": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "total": 640,
     "completed": 640,
     "unattempted": 0,
-    "verified": 5,
+    "verified": 0,
     "providers": {
       "BigBasket": {
         "searched": 160,
@@ -23947,10 +23947,10 @@
       },
       "Blinkit": {
         "searched": 160,
-        "verified": 5,
+        "verified": 0,
         "failed": 0,
-        "noQuote": 155,
-        "blocked": 13
+        "noQuote": 160,
+        "blocked": 118
       },
       "Instamart": {
         "searched": 160,

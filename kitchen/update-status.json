@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-06T01:55:43.416Z",
+  "checkedAt": "2026-12-07T02:05:52.526Z",
   "retailers": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "total": 640,
     "completed": 640,
     "unattempted": 0,
@@ -37,7 +37,10 @@
       }
     }
   },
-  "marketErrors": [],
+  "marketErrors": [
+    "rice: ValueError: No unambiguous source date found",
+    "dal: ValueError: No unambiguous source date found"
+  ],
   "extraSources": {
     "checkedAt": "2026-12-07T01:53:35.550Z",
     "government": [

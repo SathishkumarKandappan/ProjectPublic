@@ -1,18 +1,18 @@
 {
-  "checkedAt": "2026-12-07T03:57:00.172Z",
+  "checkedAt": "2026-12-08T02:18:50.784Z",
   "retailers": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "total": 640,
     "completed": 640,
     "unattempted": 0,
-    "verified": 1,
+    "verified": 0,
     "providers": {
       "BigBasket": {
         "searched": 160,
-        "verified": 1,
+        "verified": 0,
         "failed": 0,
-        "noQuote": 159,
-        "blocked": 120
+        "noQuote": 160,
+        "blocked": 122
       },
       "Blinkit": {
         "searched": 160,

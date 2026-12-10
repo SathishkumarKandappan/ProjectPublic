@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-10T10:55:33.529747+00:00",
+  "checkedAt": "2026-12-10T11:20:55.215756+00:00",
   "errors": [
-    "vegetables: URLError: <urlopen error timed out>"
+    "rice: ValueError: No unambiguous source date found",
+    "vegetables: URLError: <urlopen error timed out>",
+    "dal: ValueError: No unambiguous source date found"
   ],
   "records": [
     {

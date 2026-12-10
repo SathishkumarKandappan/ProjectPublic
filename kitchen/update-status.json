@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-09T00:58:22.339Z",
+  "checkedAt": "2026-12-10T04:25:06.914Z",
   "retailers": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "total": 640,
     "completed": 640,
     "unattempted": 0,
@@ -37,7 +37,9 @@
       }
     }
   },
-  "marketErrors": [],
+  "marketErrors": [
+    "vegetables: ValueError: No unambiguous source date found"
+  ],
   "extraSources": {
     "checkedAt": "2026-12-10T04:12:47.308Z",
     "government": [

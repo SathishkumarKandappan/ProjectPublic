@@ -1,3 +1,19 @@
+# Current school-kitchen policy — updated 12 December 2026
+
+Use `supplier-source.json` and the linked Pramiti_Lunch Google Sheet whenever the user asks for a price refresh. This is an on-request workflow, not an automatic supplier sync. Discover the newest real weekly tabs from metadata; skip tabs marked TEST. Prefer current and past dated quantity/cost rows, preserve matching units, and label future-menu cost references as planned. Do not edit the source Sheet. The old RamLal price list is not the current supplier.
+
+The active daily package budget is ₹2,000 for 200 people (₹10 each). Check grain, pulses, vegetables and dairy explicitly; show any budget gap instead of shrinking food-group targets to force a fit. Lunch planning uses 25 g dry pulses in the curry and 10 g in the side, at least 75 g raw non-starchy vegetables, and at least 40 g dry grain per person. These are transparent planning assumptions, not age-specific nutritional certification.
+
+Plain rice uses red rice. Mixed-rice dishes use **boiled white rice at the user-confirmed ₹45/kg**. Roti has varied vegetarian accompaniments and is served with curd rice. Roti planning uses 40 g wheat flour + 20 g dry boiled white rice per person. Only **sweet ragi ganji, with or without Nandini milk**, belongs in active plans; salted/curd ragi ganji is historical archive material only. Nandini milk and curd remain the dairy policy. Monday uses purchased curd; other days use milk-set curd with estimated 1:1 yield. Buttermilk planning now assumes 100 ml per person (one 100 ml or two 50 ml tea glasses), 1 curd : 3 water, i.e. 5 L dairy input for 200; review this assumption against actual served glasses.
+
+Current recipe cards and creative ideas show dal-enriched adaptations explicitly. Meal packages portion these recipes to the declared food-group targets; standalone recipe baskets and small package servings differ and show their actual quantities. An evening snack is half the standalone card basket. Preserve all older recipe, creative and package collections in Archive; old budgets and portions are history.
+
+Supplier-driven costing uses the latest eligible new-supplier rate for each exact ingredient/unit, not the lowest historical price. Missing current-supplier items may use actual older online/market references with `referenceOnly:true`. Do not restamp such observations or claim checkout/availability verification. On 12 December, the Sheet was read successfully, retailer-domain access was blocked and the configured search API was quota-exhausted. No new retailer price was invented. The full provenance and status are in `supplier.json` and `update-status.json`.
+
+Validate every JSON file before publishing and reject truncated command output. Publish only whitelisted kitchen files to `feat/bangalore-kitchen-budget`, then matching static blob SHAs to `gh-pages`. Keep `work/` and raw Sheet/menu reads out of both published trees.
+
+## Historical implementation notes
+
 # Kitchen Ledger
 
 https://sathishkumarkandappan.github.io/ProjectPublic/kitchen/

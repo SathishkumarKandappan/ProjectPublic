@@ -1,0 +1,24 @@
+{
+  "spreadsheetId": "11qP9GH8DDjuy99mfjI9rbI29X2UZj3WErXDW26aW-ZU",
+  "url": "https://docs.google.com/spreadsheets/d/11qP9GH8DDjuy99mfjI9rbI29X2UZj3WErXDW26aW-ZU/edit",
+  "refreshMode": "on_user_request",
+  "lastChecked": "2026-12-12",
+  "checkedTabs": [
+    "12th December",
+    "Real 5th December ",
+    "November 28th",
+    "Hameed November 21st"
+  ],
+  "policy": [
+    "Read metadata on each requested refresh; discover newest genuine weekly tabs.",
+    "Ignore tabs containing TEST. Do not edit the source Sheet.",
+    "Exclude future menu dates from current supplier rates.",
+    "Derive price from explicit cost and matching quantity; preserve pieces, packets, bunches and litres.",
+    "Latest eligible dated observation wins, not the lowest historical price.",
+    "Do not use the old RamLal list as current rates for the changed supplier.",
+    "Do not convert per-piece or per-bunch prices to kg without an explicit weighed quantity.",
+    "Only sweet ragi ganji, with or without milk, is active.",
+    "Mixed rice and curd rice use user-confirmed boiled white rice at ₹45/kg.",
+    "Roti has varied dal and vegetable accompaniments with curd rice alongside."
+  ]
+}

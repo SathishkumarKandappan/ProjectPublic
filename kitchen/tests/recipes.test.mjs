@@ -18,7 +18,7 @@ for(const type of types){const a=dailyIdeas(quote,{type,date:'2026-11-14'}),b=da
 assert.notDeepEqual(dailyIdeas(quote,{type:'Palya',all:true}).map(d=>d.id),dailyIdeas((name,unit)=>({price:name==='Potato'?1000:1,unit}),{type:'Palya',all:true}).map(d=>d.id));
 assert.ok(dailyIdeas(()=>null,{type:'Curry',date:'2026-11-14'}).every(d=>d.score===null));
 assert.equal(dailyIdeas(quote,{query:'DOES NOT EXIST',all:true}).length,0);
-assert.ok(dishes.every(d=>![...previousDishes,...oldestDishes].some(old=>old.name===d.name)));assert.ok(dishes.every(d=>d.introduced==='2026-11-23'));
+assert.ok(dishes.every(d=>![...previousDishes,...oldestDishes].some(old=>old.name===d.name)));assert.ok(dishes.every(d=>['2026-11-23','2026-12-12'].includes(d.introduced)));
 const latest=JSON.parse(fs.readFileSync('kitchen/manual-2026-11-23.json')).quotes.filter(q=>q.observed==='2026-11-23');const quotes=[...supplierSeed,...pdfRates,...latest];
 for(const d of dishes){const e=estimateDish(d,(n,u)=>quotes.find(q=>q.name===n&&q.unit===u));assert.equal(e.missing,0,d.name+' has an unpriced ingredient');assert.ok(e.perPortion>0);for(const i of e.ingredients)assert.ok(i.quantity>0&&i.quantity<11,d.name+' '+i.name);}
 console.log('PASS: 300 distinct dishes; 50 per category; all 28 Indian states; 30+ international associations; price/date rotation; all ingredients have matching-unit references');

@@ -1,3 +1,4 @@
+import {enrichDish} from './balance.js?v=33';
 import {estimateDish} from './costing.js';
 const q=(quantity,unit='kg')=>({quantity,unit});
 const tender=['Pumpkin','Bottle gourd','Carrot','Beetroot','Chayote'];
@@ -17,7 +18,7 @@ export function buildCreativeIdeas(getQuote,{date,limit=36}={}){
    const base=pool[(start+i)%pool.length],ingredients=[base.name,...t.ingredients];
    const quantities={...t.quantities,[base.name]:q(t.id==='ragi-fudge'?.4:.6),'Cooking oil (unspecified)':q(.02,'litre'),Salt:q(.01),'Cumin seeds':q(.005),'Mustard seeds':q(.005)};
    const d={id:'creative-'+t.id+'-'+base.name.toLowerCase().replace(/[^a-z]+/g,'-'),name:base.name+' '+t.name,type:t.type,state:t.state,base:base.name,unit:'kg',ingredients,quantities,noOil:!!t.noOil,noSalt:!!t.noSalt,creative:true,basePrice:base.quote.price,steps:t.steps,description:'An original '+t.type.toLowerCase()+' idea using '+label(base.name)+'.',reason:'Budget pick: '+base.name+' is one of the '+pool.length+' lowest-priced suitable ingredients checked for this recipe.'};
-   ideas.push({...d,estimate:estimateDish(d,getQuote)});
+   const enriched=enrichDish(d);ideas.push({...enriched,estimate:estimateDish(enriched,getQuote)});
   }
  }
  return ideas.sort((a,b)=>a.estimate.missing-b.estimate.missing||a.estimate.perPortion-b.estimate.perPortion||a.id.localeCompare(b.id)).slice(0,limit);

@@ -78,5 +78,29 @@
     "references": 291,
     "notice": "Public listed and search-indexed price references rechecked on 23 November 2026. Some source pages are cached. Seller price-effective dates, Bangalore checkout prices and availability are not verified. Sold-out and regional references retain their labels."
   },
-  "manualCheckedAt": "2026-11-23T09:40:16.379Z"
+  "manualCheckedAt": "2026-12-12T13:48:25.656669+00:00",
+  "supplierReview": {
+    "checkedAt": "2026-12-12",
+    "sourceUrl": "https://docs.google.com/spreadsheets/d/11qP9GH8DDjuy99mfjI9rbI29X2UZj3WErXDW26aW-ZU/edit",
+    "tabs": [
+      "12th December",
+      "Real 5th December ",
+      "November 28th",
+      "Hameed November 21st"
+    ],
+    "currentMatchingUnitRates": 66,
+    "futureMenuRowsNotTreatedAsPurchases": 63,
+    "plannedOnlyItems": [
+      "Moong dal"
+    ],
+    "boiledWhiteRice": 45,
+    "refreshMode": "on user request"
+  },
+  "manualExternalReview": {
+    "checkedAt": "2026-12-12",
+    "verifiedNewQuotes": 0,
+    "retailers": "Not refreshed: external retailer domains denied by enforced network policy",
+    "search": "Configured Google Search grounding API returned quota exhausted (HTTP 429)",
+    "policy": "Retain all existing market and retailer prices with their original observation dates. Do not label them as current."
+  }
 }

@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-12T04:27:45.269Z",
+  "checkedAt": "2026-11-17T23:07:38.656Z",
   "retailers": {
-    "date": "2026-12-12",
+    "date": "2026-11-18",
     "total": 640,
     "completed": 640,
     "unattempted": 0,
@@ -12,7 +12,7 @@
         "verified": 0,
         "failed": 0,
         "noQuote": 160,
-        "blocked": 122
+        "blocked": 121
       },
       "Blinkit": {
         "searched": 160,
@@ -39,7 +39,7 @@
   },
   "marketErrors": [],
   "extraSources": {
-    "checkedAt": "2026-12-12T04:15:25.971Z",
+    "checkedAt": "2026-11-17T22:55:11.091Z",
     "government": [
       {
         "provider": "data.gov.in",
@@ -71,5 +71,36 @@
     ],
     "governmentRecords": 0,
     "apiQuotes": 0
+  },
+  "manualReview": {
+    "checkedAt": "2026-11-23",
+    "ingredients": 160,
+    "references": 291,
+    "notice": "Public listed and search-indexed price references rechecked on 23 November 2026. Some source pages are cached. Seller price-effective dates, Bangalore checkout prices and availability are not verified. Sold-out and regional references retain their labels."
+  },
+  "manualCheckedAt": "2026-12-12T13:48:25.656669+00:00",
+  "supplierReview": {
+    "checkedAt": "2026-12-12",
+    "sourceUrl": "https://docs.google.com/spreadsheets/d/11qP9GH8DDjuy99mfjI9rbI29X2UZj3WErXDW26aW-ZU/edit",
+    "tabs": [
+      "12th December",
+      "Real 5th December ",
+      "November 28th",
+      "Hameed November 21st"
+    ],
+    "currentMatchingUnitRates": 66,
+    "futureMenuRowsNotTreatedAsPurchases": 63,
+    "plannedOnlyItems": [
+      "Moong dal"
+    ],
+    "boiledWhiteRice": 45,
+    "refreshMode": "on user request"
+  },
+  "manualExternalReview": {
+    "checkedAt": "2026-12-12",
+    "verifiedNewQuotes": 0,
+    "retailers": "Not refreshed: external retailer domains denied by enforced network policy",
+    "search": "Configured Google Search grounding API returned quota exhausted (HTTP 429)",
+    "policy": "Retain all existing market and retailer prices with their original observation dates. Do not label them as current."
   }
 }

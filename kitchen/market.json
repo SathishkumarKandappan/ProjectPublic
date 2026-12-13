@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T08:38:36.437679+00:00",
+  "checkedAt": "2026-12-13T09:44:41.593927+00:00",
   "errors": [
     "rice: ValueError: No unambiguous source date found",
     "dal: ValueError: No unambiguous source date found"

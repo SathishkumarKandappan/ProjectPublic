@@ -24001,22 +24001,35 @@
       "url": "https://blinkit.com/prn/pointed-gourd-250-g-parval/prid/425780",
       "observed": "2026-12-10",
       "source": "Blinkit · search / product structured offer"
+    },
+    {
+      "retailer": "BigBasket",
+      "name": "Sattu",
+      "unit": "kg",
+      "price": 209.5,
+      "pack": "1 kg",
+      "packQuantity": 209.5,
+      "product": "Buy BB Royal Organic Sattu Atta Online at Best Price of Rs 209.5 ...",
+      "url": "https://www.bigbasket.com/pd/40184724/bb-royal-organic-sattu-atta-1-kg/",
+      "observed": "2026-12-13",
+      "basis": "Search-indexed reference",
+      "source": "BigBasket search-indexed price reference"
     }
   ],
-  "checkedAt": "2026-12-13T08:51:30.534Z",
+  "checkedAt": "2026-12-13T09:57:30.755Z",
   "collection": {
     "date": "2026-12-13",
     "total": 652,
     "completed": 652,
     "unattempted": 0,
-    "verified": 0,
+    "verified": 1,
     "providers": {
       "BigBasket": {
         "searched": 163,
-        "verified": 0,
+        "verified": 1,
         "failed": 0,
-        "noQuote": 163,
-        "blocked": 122
+        "noQuote": 162,
+        "blocked": 121
       },
       "Blinkit": {
         "searched": 163,

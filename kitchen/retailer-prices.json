@@ -24016,20 +24016,20 @@
       "source": "BigBasket search-indexed price reference"
     }
   ],
-  "checkedAt": "2026-12-13T09:57:30.755Z",
+  "checkedAt": "2026-12-13T10:10:25.697Z",
   "collection": {
     "date": "2026-12-13",
     "total": 652,
     "completed": 652,
     "unattempted": 0,
-    "verified": 1,
+    "verified": 0,
     "providers": {
       "BigBasket": {
         "searched": 163,
-        "verified": 1,
+        "verified": 0,
         "failed": 0,
-        "noQuote": 162,
-        "blocked": 121
+        "noQuote": 163,
+        "blocked": 123
       },
       "Blinkit": {
         "searched": 163,

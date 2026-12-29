@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-28T03:05:28.846Z",
+  "checkedAt": "2026-12-29T02:39:58.294Z",
   "retailers": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "total": 652,
     "completed": 652,
     "unattempted": 0,
@@ -11,7 +11,7 @@
         "searched": 163,
         "verified": 46,
         "failed": 0,
-        "noQuote": 120,
+        "noQuote": 119,
         "blocked": 124
       },
       "Blinkit": {

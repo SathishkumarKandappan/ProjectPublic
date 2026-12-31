@@ -1,18 +1,18 @@
 {
-  "checkedAt": "2026-12-31T03:12:55.691Z",
+  "checkedAt": "2026-12-31T03:26:04.482Z",
   "retailers": {
     "date": "2026-12-31",
     "total": 652,
     "completed": 652,
     "unattempted": 0,
-    "verified": 38,
+    "verified": 47,
     "providers": {
       "BigBasket": {
         "searched": 163,
-        "verified": 38,
+        "verified": 47,
         "failed": 0,
-        "noQuote": 127,
-        "blocked": 125
+        "noQuote": 116,
+        "blocked": 123
       },
       "Blinkit": {
         "searched": 163,
@@ -37,10 +37,7 @@
       }
     }
   },
-  "marketErrors": [
-    "rice: ValueError: No unambiguous source date found",
-    "dal: ValueError: No unambiguous source date found"
-  ],
+  "marketErrors": [],
   "extraSources": {
     "checkedAt": "2026-12-31T03:13:34.002Z",
     "government": [

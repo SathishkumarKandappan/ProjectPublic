@@ -28748,9 +28748,9 @@
       "retailer": "BigBasket",
       "name": "Paneer",
       "unit": "kg",
-      "price": 435,
+      "price": 470,
       "pack": "1 kg",
-      "packQuantity": 435,
+      "packQuantity": 470,
       "product": "Amul Fresh Malai Paneer, 1 kg",
       "url": "https://bbnow.bigbasket.com/pd/40096749/amul-malai-fresh-paneer-1-kg/",
       "observed": "2026-12-31",
@@ -28928,9 +28928,9 @@
       "retailer": "BigBasket",
       "name": "Sunflower oil",
       "unit": "litre",
-      "price": 159.6,
+      "price": 159.925,
       "pack": "2 L",
-      "packQuantity": 319.2,
+      "packQuantity": 319.85,
       "product": "Sunpure  Refined Sunflower Oil, 2 L",
       "url": "https://bbnow.bigbasket.com/pd/40277668/sunpure-refined-sunflower-oil-rich-in-vitamin-a-d-e-2-l-pet-bottle/?nc=l2category&t_pos_item=24&t_pos_sec=1&t_s=Refined%2520Sunflower%2520Oil",
       "observed": "2026-12-31",
@@ -28997,20 +28997,20 @@
       "source": "BigBasket · search / product structured offer"
     }
   ],
-  "checkedAt": "2026-12-31T02:59:08.067Z",
+  "checkedAt": "2026-12-31T03:12:55.691Z",
   "collection": {
     "date": "2026-12-31",
     "total": 652,
     "completed": 652,
     "unattempted": 0,
-    "verified": 46,
+    "verified": 38,
     "providers": {
       "BigBasket": {
         "searched": 163,
-        "verified": 46,
+        "verified": 38,
         "failed": 0,
-        "noQuote": 119,
-        "blocked": 124
+        "noQuote": 127,
+        "blocked": 125
       },
       "Blinkit": {
         "searched": 163,

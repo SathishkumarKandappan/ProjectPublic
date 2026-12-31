@@ -1,6 +1,9 @@
 {
-  "checkedAt": "2026-12-30T00:43:38.300344+00:00",
-  "errors": [],
+  "checkedAt": "2026-12-31T02:46:42.627822+00:00",
+  "errors": [
+    "rice: ValueError: No unambiguous source date found",
+    "dal: ValueError: No unambiguous source date found"
+  ],
   "records": [
     {
       "name": "Chana dal",
@@ -15467,6 +15470,231 @@
       "source": "India Prices",
       "basis": "Listed dal retail price",
       "url": "https://www.indiaprices.co.in/dal/bengaluru-dal-price/"
+    },
+    {
+      "name": "Ash gourd",
+      "unit": "kg",
+      "price": 28.5,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Beetroot",
+      "unit": "kg",
+      "price": 54.5,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Bitter gourd",
+      "unit": "kg",
+      "price": 61,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Bottle gourd",
+      "unit": "kg",
+      "price": 43.5,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Brinjal",
+      "unit": "kg",
+      "price": 49,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Cabbage",
+      "unit": "kg",
+      "price": 40.5,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Carrot",
+      "unit": "kg",
+      "price": 49,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Cauliflower",
+      "unit": "kg",
+      "price": 50.5,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Coriander leaves",
+      "unit": "kg",
+      "price": 21.5,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Cucumber",
+      "unit": "kg",
+      "price": 39.5,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Curry leaves",
+      "unit": "kg",
+      "price": 52.5,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Drumstick",
+      "unit": "kg",
+      "price": 78.5,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "French beans",
+      "unit": "kg",
+      "price": 91.5,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Garlic",
+      "unit": "kg",
+      "price": 218.5,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Ginger",
+      "unit": "kg",
+      "price": 210.5,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Green chilli",
+      "unit": "kg",
+      "price": 92.5,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Green peas",
+      "unit": "kg",
+      "price": 88.5,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Okra",
+      "unit": "kg",
+      "price": 43.5,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Onion (big)",
+      "unit": "kg",
+      "price": 52.5,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Potato",
+      "unit": "kg",
+      "price": 43.5,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Pumpkin",
+      "unit": "kg",
+      "price": 27.5,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Radish",
+      "unit": "kg",
+      "price": 48,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Ridge gourd",
+      "unit": "kg",
+      "price": 54.5,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Spinach",
+      "unit": "kg",
+      "price": 15.5,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
+    },
+    {
+      "name": "Tomato",
+      "unit": "kg",
+      "price": 32.5,
+      "date": "2026-12-31",
+      "source": "Vegetable Market Price",
+      "basis": "Retail range midpoint",
+      "url": "https://www.vegetablemarketprice.com/market/bangalore/today"
     }
   ]
 }
